@@ -138,7 +138,7 @@
     },
     {
       "id": "qurbanihat",
-      "title": "QurbaniHut",
+      "title": "QurbaniHat",
       "description": "QurbaniHat is a modern web application where users can explore livestock (cows, goats, etc.) for Qurbani, view detailed information, and place bookings after authentication.",
       "category": "Web App",
       "image": "/qurbanihat.png",
@@ -169,7 +169,7 @@
       "title": "DigiTools",
       "description": "A comprehensive marketplace for premium AI tools, design assets, and productivity software featuring a modern, user-friendly interface.",
       "category": "Web App",
-      "image": "/digitools.png",
+      "image": "/DigiTools.png",
       "color": "primary",
       "year": "2026",
       "liveUrl": "https://astonishing-taiyaki-338762.netlify.app/",
