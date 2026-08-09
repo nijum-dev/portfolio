@@ -1,0 +1,182 @@
+{
+  "personalInfo": {
+    "name": "Nijum",
+    "role": "Full Stack Developer",
+    "email": "jannatnijum12@gmail.com",
+    "phone": "+8801706665857",
+    "location": "Sylhet, Bangladesh",
+    "tagline": "building Digital Experiences.",
+    "bio": "I specialize in crafting high-end, immersive web interfaces and integrating cutting-edge AI solutions. Elevating brands through precision design and robust engineering in a kinetic digital landscape.",
+    "about": [
+      "I’m Khatune Jannat Nijum, a Computer Science & Engineering student at Metropolitan University and a passionate full-stack web developer. With a foundation in C, C++, and Java, I’ve grown into building modern, scalable web applications using TypeScript, React, Next.js, Tailwind CSS, Node.js, Express.js, Better Auth, and MongoDB.",
+      "I enjoy turning ideas into clean, intuitive digital experiences while continuously exploring new technologies and better ways to solve problems. Beyond coding, I’m involved in the MU CSE Society, MU Research Society, and Flames Musical Club, along with social volunteering—experiences that continue to shape my leadership, creativity, and teamwork.",
+      "I build, I learn, I collaborate, and I keep growing."
+    ],
+    "social": {
+      "github": "https://github.com/nijum-dev",
+      "linkedin": "https://www.linkedin.com/in/khatune-jannat-nijum",
+      "twitter": "#"
+    }
+  },
+  "stats": [
+    {
+      "value": "2+",
+      "label": "Years of Learning Experience"
+    },
+    {
+      "value": "30+",
+      "label": "Projects Completed"
+    }
+  ],
+  "technologies": [
+    { "name": "HTML", "iconUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" },
+    { "name": "CSS", "iconUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" },
+    { "name": "Tailwind", "iconUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" },
+    { "name": "JavaScript", "iconUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" },
+    { "name": "TypeScript", "iconUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" },
+    { "name": "React", "iconUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" },
+    { "name": "Next.js", "iconUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" },
+    { "name": "Node.js", "iconUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" },
+    { "name": "Express", "iconUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg" },
+    { "name": "MongoDB", "iconUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" },
+    { "name": "Git", "iconUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" },
+    { "name": "GitHub", "iconUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" },
+    { "name": "Figma", "iconUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" },
+    { "name": "C", "iconUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" },
+    { "name": "C++", "iconUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" },
+    { "name": "Java", "iconUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" }
+  ],
+  "skills": [
+    {
+      "category": "Frontend Development",
+      "items": ["Next.JS", "React.JS", "TypeScript", "JavaScript(ES6+)", "Tailwind CSS", "CSS", "HTML"]
+    },
+    {
+      "category": "Backend & Tools",
+      "items": ["Node.JS", "Express.JS", "MongoDB", "Git", "GitHub", "Figma"]
+    },
+    {
+      "category": "Programming Languages",
+      "items": ["C", "C++", "Java", "JavaScript(ES6+)", "TypeScript"]
+    }
+  ],
+  "education": [
+    {
+      "duration": "July 2023 - Present (Exp. 2027)",
+      "location": "Sylhet, Bangladesh",
+      "degree": "B.Sc. in Computer Science and Engineering (CSE)",
+      "institution": "Metropolitan University",
+      "description": "Building a strong foundation in Computer Science & Engineering through hands-on exploration of software development, algorithms, data structures, and modern web technologies. Alongside academics, I actively contribute to research, technical communities, and collaborative initiatives, turning knowledge into practical experience and continuously expanding my perspective as a developer.",
+      "courses": [
+        "Data Structures & Algorithms",
+        "Object-Oriented Programming (Java)",
+        "Database Management Systems",
+        "Web Programming",
+        "Software Engineering & Design Patterns",
+        "Competitive Programming",
+        "Artificial Intelligence",
+        "Machine Learning"
+      ]
+    }
+  ],
+  "services": [
+    {
+      "id": "web-development",
+      "title": "Web Development",
+      "description": "Building robust, scalable, and lightning-fast web applications. Specializing in modern frameworks and semantic, accessible markup.",
+      "icon": "code",
+      "color": "primary"
+    },
+    {
+      "id": "ui-ux-design",
+      "title": "UI/UX Design",
+      "description": "Crafting intuitive, immersive digital journeys that prioritize user needs while maintaining striking visual aesthetics.",
+      "icon": "design_services",
+      "color": "secondary"
+    },
+    {
+      "id": "ai-integration",
+      "title": "AI Integration",
+      "description": "Leveraging intelligent APIs and machine learning models to automate workflows, personalize experiences, and create smarter applications.",
+      "icon": "smart_toy",
+      "color": "tertiary"
+    }
+  ],
+  "certifications": [
+    {
+      "title": "Winner Certificate of Semi-Final Round (ICT Olympiad Bangladesh - Season 2)",
+      "issuer": "ICT Olympiad Bangladesh",
+      "skills": ["Information Technology"]
+    },
+    {
+      "title": "Champion: Total Lunar Eclipse Photography Contest",
+      "issuer": "Metropolitan University Geography and Astronomical Society",
+      "skills": ["Photography"]
+    },
+    {
+      "title": "Spoken English Course - HEXAS",
+      "issuer": "HEXA'S Zindabazar",
+      "date": "May 2019",
+      "description": "Successfully completed a Spoken English training program at HEXAS, achieving (83%). The course is focused on improving spoken fluency, pronunciation, grammar, vocabulary, and real-life communication skills.",
+      "skills": ["Spoken English", "English Grammar", "Public Speaking", "Communication"]
+    }
+  ],
+  "works": [
+    {
+      "id": "legalease",
+      "title": "LegalEase",
+      "description": "LegalEase is a digital platform that connects clients with lawyers, enabling users to discover, hire, and manage legal services through a secure online platform.",
+      "category": "Web Platform",
+      "image": "/legalease.png",
+      "color": "primary",
+      "year": "2024",
+      "liveUrl": "https://legal-ease-client-blond.vercel.app",
+      "githubUrl": "https://github.com/nijum-dev/Legal-Ease",
+      "challenges": ["Implementing secure payment gateways.", "Ensuring real-time chat functionality.", "Building a scalable database schema."],
+      "futurePlans": ["Mobile app release.", "AI-powered lawyer matching.", "Multi-language support."],
+      "tags": ["Next.js", "React", "TypeScript", "Tailwind CSS", "Node.js", "Express.js", "MongoDB", "Better Auth", "JWT", "Stripe", "Framer Motion", "imgBB API"]
+    },
+    {
+      "id": "qurbanihat",
+      "title": "QurbaniHut",
+      "description": "QurbaniHat is a modern web application where users can explore livestock (cows, goats, etc.) for Qurbani, view detailed information, and place bookings after authentication.",
+      "category": "Web App",
+      "image": "/qurbanihat.png",
+      "color": "secondary",
+      "year": "2025",
+      "liveUrl": "https://b13-a08-chi.vercel.app",
+      "githubUrl": "https://github.com/nijum-dev/B13-A08",
+      "challenges": ["Handling high traffic during peak seasons.", "Verifying seller authenticity.", "Optimizing image loads for livestock."],
+      "futurePlans": ["Integrating logistics tracking.", "Adding a bidding system.", "Expanding to more cities."],
+      "tags": ["Next.js", "Tailwind CSS", "DaisyUI", "Vercel", "mongodb"]
+    },
+    {
+      "id": "keenkeeper",
+      "title": "KeenKeeper",
+      "description": "Friends Keeper is a simple and clean web application that helps you track and maintain meaningful relationships. It allows you to manage your friends, monitor when you last contacted them, and stay consistent with your social connections.",
+      "category": "Web App",
+      "image": "/keenkeeper.png",
+      "color": "tertiary",
+      "year": "2025",
+      "liveUrl": "https://b13-a07-eta.vercel.app/",
+      "githubUrl": "https://github.com/nijum-dev/b13-a07",
+      "challenges": ["Designing an intuitive tracking UI.", "Managing local state effectively.", "Creating meaningful reminders."],
+      "futurePlans": ["Adding cloud sync.", "Integrating with social media APIs.", "Advanced statistics dashboard."],
+      "tags": ["Next.js (App Router)", "React.js", "Tailwind CSS", "JSON"]
+    },
+    {
+      "id": "digitools",
+      "title": "DigiTools",
+      "description": "A comprehensive marketplace for premium AI tools, design assets, and productivity software featuring a modern, user-friendly interface.",
+      "category": "Web App",
+      "image": "/digitools.png",
+      "color": "primary",
+      "year": "2026",
+      "liveUrl": "https://astonishing-taiyaki-338762.netlify.app/",
+      "githubUrl": "https://github.com/nijum-dev/B13-A06",
+      "challenges": ["Building a performant search and filtering system for a large tool database.", "Ensuring a consistent dark/light mode experience across all components.", "Managing large asset files and previews efficiently."],
+      "futurePlans": ["Allowing users to submit and review AI tools.", "Implementing a subscription-based model for premium assets.", "Adding a comparison tool for different AI software."],
+      "tags": ["React", "HTML", "CSS", "JavaScript", "Tailwind CSS"]
+    }
+  ]
+}
