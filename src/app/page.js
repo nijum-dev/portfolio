@@ -1,5 +1,6 @@
 import fs from 'fs';
 import path from 'path';
+import Navigation from '@/components/Navigation';
 
 export default async function Home() {
   // Read data.json
@@ -15,23 +16,7 @@ export default async function Home() {
       <div className="glow-effect bottom-0 left-[20%]"></div>
 
       {/* Top Navigation */}
-      <nav className="fixed top-4 left-1/2 -translate-x-1/2 w-[90%] max-w-7xl rounded-full bg-surface/80 dark:bg-surface/80 backdrop-blur-xl border border-outline-variant/30 shadow-[0_0_30px_rgba(0,102,255,0.1)] flex justify-between items-center px-8 py-3 z-50">
-        <a className="font-display-lg text-headline-md tracking-tighter text-on-surface dark:text-on-surface" href="#">
-          {data.personalInfo.name.toUpperCase()}
-        </a>
-        <div className="hidden md:flex gap-8 items-center">
-          <a className="font-body-md text-body-md text-primary dark:text-primary font-bold border-b-2 border-primary pb-1" href="#work">Work</a>
-          <a className="font-body-md text-body-md text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors hover:bg-primary/10 transition-all duration-300 px-3 py-1 rounded-md" href="#services">Services</a>
-          <a className="font-body-md text-body-md text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors hover:bg-primary/10 transition-all duration-300 px-3 py-1 rounded-md" href="#about">About</a>
-          <a className="font-body-md text-body-md text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors hover:bg-primary/10 transition-all duration-300 px-3 py-1 rounded-md" href="#contact">Contact</a>
-        </div>
-        <a href="#contact" className="hidden md:flex items-center justify-center bg-primary text-on-primary px-6 py-2 rounded-full font-body-md font-semibold hover:opacity-90 transition-opacity btn-primary-glow scale-95 active:scale-90 transition-transform">
-          Hire Me
-        </a>
-        <button className="md:hidden text-on-surface">
-          <span className="material-symbols-outlined">menu</span>
-        </button>
-      </nav>
+      <Navigation name={data.personalInfo.name} />
 
       <main className="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop pt-[150px]">
         {/* Hero Section */}
@@ -52,11 +37,11 @@ export default async function Home() {
             <p className="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mb-stack-lg">
               {data.personalInfo.bio}
             </p>
-            <div className="flex gap-4">
-              <a className="bg-primary text-on-primary px-8 py-4 rounded-full font-body-md font-semibold hover:opacity-90 transition-all btn-primary-glow flex items-center gap-2" href="#work">
+            <div className="flex flex-col sm:flex-row gap-4 w-full sm:w-auto">
+              <a className="bg-primary text-on-primary px-8 py-4 rounded-full font-body-md font-semibold hover:opacity-90 transition-all btn-primary-glow flex items-center justify-center gap-2 w-full sm:w-auto" href="#work">
                 View Work <span className="material-symbols-outlined text-sm">arrow_forward</span>
               </a>
-              <a className="glass-card text-on-surface px-8 py-4 rounded-full font-body-md hover:bg-surface-variant/50 transition-colors" href="#contact">
+              <a className="glass-card text-on-surface px-8 py-4 rounded-full font-body-md hover:bg-surface-variant/50 transition-colors flex items-center justify-center w-full sm:w-auto" href="#contact">
                 Let's Talk
               </a>
             </div>
@@ -81,8 +66,8 @@ export default async function Home() {
         </section>
 
         {/* About Me Section */}
-        <section className="mb-section-gap flex flex-col md:flex-row gap-stack-lg" id="about">
-          <div className="md:w-2/3 glass-card p-8 rounded-2xl">
+        <section className="mb-section-gap flex flex-col lg:flex-row gap-stack-lg" id="about">
+          <div className="lg:w-2/3 glass-card p-6 md:p-8 rounded-2xl">
             <h2 className="font-headline-md text-headline-md text-on-surface mb-stack-md">About Me</h2>
             <div className="flex flex-col gap-4 font-body-md text-body-md text-on-surface-variant leading-relaxed">
               {data.personalInfo.about?.map((paragraph, idx) => (
@@ -91,9 +76,9 @@ export default async function Home() {
             </div>
           </div>
           
-          <div className="md:w-1/3 flex flex-col gap-4">
+          <div className="lg:w-1/3 flex flex-col sm:flex-row lg:flex-col gap-4">
             {data.stats?.map((stat, idx) => (
-              <div key={idx} className="glass-card p-8 rounded-2xl flex-1 flex flex-col justify-center items-center text-center group hover:bg-surface-variant/30 transition-colors">
+              <div key={idx} className="glass-card p-6 md:p-8 rounded-2xl flex-1 flex flex-col justify-center items-center text-center group hover:bg-surface-variant/30 transition-colors">
                 <h3 className="font-display-lg text-display-lg text-primary mb-2 group-hover:scale-110 transition-transform">{stat.value}</h3>
                 <p className="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest">{stat.label}</p>
               </div>
@@ -125,9 +110,9 @@ export default async function Home() {
         <section className="mb-section-gap flex flex-col items-center" id="skills">
           <h2 className="font-display-lg text-headline-md text-on-surface mb-2">Skills</h2>
           <p className="font-body-md text-body-md text-on-surface-variant mb-12">My Technical Level</p>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 w-full max-w-5xl">
+          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 w-full max-w-5xl">
             {data.skills?.map((skillGroup, idx) => (
-              <div key={idx} className="glass-card p-8 rounded-2xl flex flex-col group hover:bg-surface-variant/20 transition-colors">
+              <div key={idx} className="glass-card p-6 md:p-8 rounded-2xl flex flex-col group hover:bg-surface-variant/20 transition-colors">
                 <h3 className="font-headline-md text-xl text-on-surface mb-6 border-b border-outline-variant/30 pb-4">{skillGroup.category}</h3>
                 <ul className="flex flex-col gap-4">
                   {skillGroup.items.map((item, itemIdx) => (
@@ -154,9 +139,9 @@ export default async function Home() {
             {data.services.map((service, index) => (
               <div 
                 key={service.id} 
-                className={`glass-card p-8 rounded-2xl group hover:bg-surface-variant/30 transition-colors duration-500 ${
+                className={`glass-card p-6 md:p-8 rounded-2xl group hover:bg-surface-variant/30 transition-colors duration-500 ${
                   index === 0 ? 'md:col-span-2 relative overflow-hidden' : 
-                  index === 2 ? 'md:col-span-3 flex flex-col md:flex-row items-start md:items-center justify-between gap-stack-md' : ''
+                  index === 2 ? 'md:col-span-2 lg:col-span-3 flex flex-col md:flex-row items-start md:items-center justify-between gap-stack-md' : ''
                 }`}
               >
                 {index === 0 && (
@@ -233,7 +218,7 @@ export default async function Home() {
           
           <div className="w-full max-w-4xl">
             {data.education?.map((edu, idx) => (
-              <div key={idx} className="w-full glass-card border border-outline-variant/30 bg-[#151515]/80 p-8 md:p-10 rounded-2xl flex flex-col gap-4">
+              <div key={idx} className="w-full glass-card border border-outline-variant/30 bg-[#151515]/80 p-6 md:p-10 rounded-2xl flex flex-col gap-4">
                 
                 <div className="flex flex-col md:flex-row md:items-center justify-between gap-2">
                   <span className="font-label-caps text-primary uppercase tracking-widest text-xs font-semibold">
@@ -309,11 +294,11 @@ export default async function Home() {
         </section>
 
         {/* Contact Section */}
-        <section className="mb-section-gap max-w-7xl mx-auto w-full px-4 md:px-8" id="contact">
-          <div className="flex flex-col md:flex-row gap-16 lg:gap-24">
+        <section className="mb-section-gap max-w-7xl mx-auto w-full px-4 sm:px-6 md:px-8" id="contact">
+          <div className="flex flex-col lg:flex-row gap-12 lg:gap-24">
             
             {/* Left Column */}
-            <div className="w-full md:w-1/2 flex flex-col justify-center">
+            <div className="w-full lg:w-1/2 flex flex-col justify-center">
               <h2 className="font-display-xl text-4xl md:text-5xl text-white font-bold mb-6">
                 Get In Touch
               </h2>
@@ -347,7 +332,7 @@ export default async function Home() {
             </div>
             
             {/* Right Column (Form) */}
-            <div className="w-full md:w-1/2">
+            <div className="w-full lg:w-1/2">
               <form action={`mailto:${data.personalInfo.email}`} method="POST" encType="text/plain" className="flex flex-col gap-4">
                 <div className="flex flex-col md:flex-row gap-4">
                   <input 

@@ -1,5 +1,6 @@
 import fs from 'fs';
 import path from 'path';
+import Navigation from '@/components/Navigation';
 
 export default async function ProjectDetail({ params }) {
   const { id } = await params;
@@ -22,17 +23,7 @@ export default async function ProjectDetail({ params }) {
   return (
     <>
       {/* Top Navigation */}
-      <nav className="fixed top-4 left-1/2 -translate-x-1/2 w-[90%] max-w-7xl rounded-full bg-surface/80 dark:bg-surface/80 backdrop-blur-xl border border-outline-variant/30 shadow-[0_0_30px_rgba(0,102,255,0.1)] flex justify-between items-center px-8 py-3 z-50">
-        <a className="font-display-lg text-headline-md tracking-tighter text-on-surface dark:text-on-surface" href="/">
-          {data.personalInfo.name.toUpperCase()}
-        </a>
-        <div className="hidden md:flex gap-8 items-center">
-          <a className="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="/#work">Back to Projects</a>
-        </div>
-        <a href="/" className="bg-surface-variant text-on-surface px-6 py-2 rounded-full font-body-md font-semibold hover:bg-surface-bright transition-colors">
-          Home
-        </a>
-      </nav>
+      <Navigation name={data.personalInfo.name} isProjectPage={true} />
 
       <main className="max-w-7xl mx-auto px-6 md:px-12 pt-[150px] pb-32">
         <div className="flex flex-col lg:flex-row gap-12 lg:gap-20 mb-16">
@@ -56,7 +47,7 @@ export default async function ProjectDetail({ params }) {
               </span>
             </div>
             
-            <h1 className="font-display-xl text-5xl md:text-7xl text-white font-bold mb-8">
+            <h1 className="font-display-xl text-4xl sm:text-5xl md:text-7xl text-white font-bold mb-6 md:mb-8">
               {project.title}
             </h1>
             
@@ -77,11 +68,11 @@ export default async function ProjectDetail({ params }) {
               </div>
             </div>
             
-            <div className="flex flex-wrap gap-4">
-              <a href={project.liveUrl} className="bg-red-600 hover:bg-red-500 text-white px-8 py-4 rounded-xl font-body-md font-semibold transition-all shadow-[0_0_20px_rgba(220,38,38,0.4)] hover:shadow-[0_0_30px_rgba(220,38,38,0.6)] flex items-center gap-2">
+            <div className="flex flex-col sm:flex-row flex-wrap gap-4">
+              <a href={project.liveUrl} className="bg-red-600 hover:bg-red-500 text-white px-8 py-4 rounded-xl font-body-md font-semibold transition-all shadow-[0_0_20px_rgba(220,38,38,0.4)] hover:shadow-[0_0_30px_rgba(220,38,38,0.6)] flex items-center justify-center gap-2 w-full sm:w-auto">
                 Live Project <span className="material-symbols-outlined text-sm">open_in_new</span>
               </a>
-              <a href={project.githubUrl} className="bg-[#1a1a1a] hover:bg-[#252525] border border-outline-variant/30 text-white px-8 py-4 rounded-xl font-body-md font-semibold transition-all flex items-center gap-2">
+              <a href={project.githubUrl} className="bg-[#1a1a1a] hover:bg-[#252525] border border-outline-variant/30 text-white px-8 py-4 rounded-xl font-body-md font-semibold transition-all flex items-center justify-center gap-2 w-full sm:w-auto">
                 GitHub Repo <span className="material-symbols-outlined text-sm">code</span>
               </a>
             </div>
