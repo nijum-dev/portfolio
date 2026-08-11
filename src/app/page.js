@@ -41,8 +41,8 @@ export default async function Home() {
               <a className="bg-primary text-on-primary px-8 py-4 rounded-full font-body-md font-semibold hover:opacity-90 transition-all btn-primary-glow flex items-center justify-center gap-2 w-full sm:w-auto" href="#work">
                 View Work <span className="material-symbols-outlined text-sm">arrow_forward</span>
               </a>
-              <a className="glass-card text-on-surface px-8 py-4 rounded-full font-body-md hover:bg-surface-variant/50 transition-colors flex items-center justify-center w-full sm:w-auto" href="#contact">
-                Let's Talk
+              <a className="glass-card text-on-surface px-8 py-4 rounded-full font-body-md hover:bg-surface-variant/50 transition-colors flex items-center justify-center gap-2 w-full sm:w-auto" href="/resume.pdf" download>
+                Download Resume <span className="material-symbols-outlined text-sm">download</span>
               </a>
             </div>
           </div>
